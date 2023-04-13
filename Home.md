@@ -5,7 +5,7 @@ Welcome to the neighborhood_node wiki!
 [Neighborhood Node Live]()
 
 - [MVP List](https://github.com/chrisbanas/neighborhood_node/wiki/MVP-List)
-- [Schema]()
+- [Schema](https://github.com/chrisbanas/neighborhood_node/wiki/Schema)
 - [Sample State]()
 - [Frontend routes and components]()
 - [Backend routes]()
