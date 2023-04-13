@@ -1,16 +1,16 @@
 Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service for neighborhoods.
 
-### 1. Hosting (04/24/2023)
+### 1. Hosting (04/21/2023, 1 day)
 * I would like to try hosting on AWS, or even Heroku if you recommend it. I don't mind if I have to pay a little as I do not want to use Render or its free tier after seeing how bad it was during the JS project. 
 
-### 2. New account creation, login, and guest/demo login (04/04, 2 days)
+### 2. New account creation, login, and guest/demo login: (04/22/2023, 1 day)
 * Neighbors can sign up, sign in, log out
 * Neighbors can use a demo login to try the site
 * Neighbors can't use certain features without logging in (creating chirps & likes)
 * Option to change the email address or password associated with the account
 * Option to delete or deactivate the account
 
-### 3. Neighbor Dashboard & Profile
+### 3. Neighbor Dashboard & Profile: (04/23/2023, 1 day)
 * Option for Neighbors to upload a profile picture
 * Automatic cropping and resizing of images to fit
 * Option to change or remove the profile picture
@@ -18,11 +18,11 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 * Option for Neighbors to write a short bio to introduce themselves to the community
 * Character limit to keep bios concise
 
-### 4. News Feed:
+### 4. News Feed: (04/23/2023, 1 day)
 * A personalized news feed that displays posts, updates, and events from the Neighbor's neighborhood and groups.
 * Algorithms that suggest relevant content based on the Neighbor's activity, search history, and preferences
 
-### 5. Post, Like, Comment, Share, Upload, Geo Locate
+### 5. Post, Like, Comment, Share, Upload, Geo Locate (04/24/2023, 1 day)
 * Neighbors can create posts
 * Neighbors can like posts and count will display
 * Neighbors can comment on posts
@@ -30,18 +30,18 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 * Neighbors can tag geo location in posts
 
 
-### 6. Search
+### 6. Search (04/25/2023, 1 day)
 * A search bar at the top of the app or website for Neighbors to enter their search queries
 * Neighbors can search the website for content that contains the values they entered in the search
 * Ability to search for keywords or phrases related to the Neighbor's search query
 * Intelligent search suggestions that appear as the Neighbor types to help refine the search
 
 
-### 7. Production README (04/13, 0.5 days)
+### 7. Production README (05/05/23, 0.5 days)
 
 ---------------
 
-### 8. Bonus
+### 8. Bonus (04/26/ - 05/04, 8 day)
 
 #### Private Messaging:
 * Allow Neighbors to send private messages to their neighbors or group members.
