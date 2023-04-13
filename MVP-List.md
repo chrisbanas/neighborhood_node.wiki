@@ -41,7 +41,7 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 
 ---------------
 
-### 8. Bonus (04/27/23 - 05/04/23, 8 days)
+### 8. Bonus (04/27/2023 - 05/04/2023, 8 days)
 
 #### Private Messaging:
 * Allow Neighbors to send private messages to their neighbors or group members.
