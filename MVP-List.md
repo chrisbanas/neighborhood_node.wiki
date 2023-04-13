@@ -1,6 +1,6 @@
 Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service for neighborhoods.
 
-### 1. Hosting (04/21/2023, 1 day)
+### 1. Hosting (04/21/2023, 0.5 day)
 * I would like to try hosting on AWS, or even Heroku if you recommend it. I don't mind if I have to pay a little as I do not want to use Render or its free tier after seeing how bad it was during the JS project. 
 
 ### 2. New account creation, login, and guest/demo login: (04/22/2023, 1 day)
