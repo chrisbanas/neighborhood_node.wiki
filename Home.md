@@ -1,6 +1,6 @@
 Welcome to the neighborhood_node wiki!
 
-# Neighborhood Node Design Documents
+## Neighborhood Node Design Documents
 
 [Neighborhood Node Live](https://github.com/chrisbanas/neighborhood_node/wiki)
 
