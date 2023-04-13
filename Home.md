@@ -4,7 +4,7 @@ Welcome to the neighborhood_node wiki!
 
 [Neighborhood Node Live]()
 
-- [Feature List]()
+- [MVP List]()
 - [Schema]()
 - [Sample State]()
 - [Frontend routes and components]()
