@@ -18,11 +18,11 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 * Option for Neighbors to write a short bio to introduce themselves to the community
 * Character limit to keep bios concise
 
-### 4. News Feed: (04/23/2023, 1 day)
+### 4. News Feed: (04/24/2023, 1 day)
 * A personalized news feed that displays posts, updates, and events from the Neighbor's neighborhood and groups.
 * Algorithms that suggest relevant content based on the Neighbor's activity, search history, and preferences
 
-### 5. Post, Like, Comment, Share, Upload, Geo Locate (04/24/2023, 1 day)
+### 5. Post, Like, Comment, Share, Upload, Geo Locate (04/25/2023, 1 day)
 * Neighbors can create posts
 * Neighbors can like posts and count will display
 * Neighbors can comment on posts
@@ -30,7 +30,7 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 * Neighbors can tag geo location in posts
 
 
-### 6. Search (04/25/2023, 1 day)
+### 6. Search (04/26/2023, 1 day)
 * A search bar at the top of the app or website for Neighbors to enter their search queries
 * Neighbors can search the website for content that contains the values they entered in the search
 * Ability to search for keywords or phrases related to the Neighbor's search query
@@ -41,7 +41,7 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 
 ---------------
 
-### 8. Bonus (04/26/ - 05/04, 8 days)
+### 8. Bonus (04/27/ - 05/04, 8 days)
 
 #### Private Messaging:
 * Allow Neighbors to send private messages to their neighbors or group members.
