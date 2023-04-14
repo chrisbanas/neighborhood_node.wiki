@@ -31,7 +31,7 @@
 | `id`              | bigint    | not null, primary key          |
 | `body`            | text      | not null                       |
 | `author_id`       | bigint    | not null, indexed, foreign key |
-| `neighborhood_id` | datetime  | not null, indexed, foreign key |
+| `neighborhood_id` | bigint    | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -52,7 +52,7 @@
 | `id`              | bigint    | not null, primary key          |
 | `user_id`         | bigint    | not null, indexed, foreign key |
 | `post_id`         | bigint    | not null, indexed, foreign key |
-| `neighborhood_id` | datetime  | not null, indexed, foreign key |
+| `neighborhood_id` | bigint    | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
