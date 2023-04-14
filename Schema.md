@@ -108,8 +108,33 @@
 
 ## `events`
 
-
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `author_id`       | bigint    | not null, indexed, foreign key |
+| `neighborhood_id` | bigint    | not null, indexed, foreign key |
+| `title`           | string    | not null                       |
+| `description`     | text      | not null                       |
+| `location`        | string    | not null                       |
+| `start_time`      | datetime  | not null                       |
+| `end_time`        | datetime  | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
 --------------
 
 ## `classifieds`
+
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `author_id`       | bigint    | not null, indexed, foreign key |
+| `neighborhood_id` | bigint    | not null, indexed, foreign key |
+| `title`           | string    | not null                       |
+| `description`     | text      | not null                       |
+| `location`        | string    | not null                       |
+| `price`           | int       | not null                       |
+| 'free'            | booleen   | not null                       |
+| `category`        | string    | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
