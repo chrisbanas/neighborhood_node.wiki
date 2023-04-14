@@ -14,5 +14,30 @@
 | `updated_at`      | datetime  | not null                  |
 | `last_login`      | datetime  | not null                  |
 
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* `has_many :posts`
+* `has_many :comments`
+* `has_many :likes`
 
+--------------
 
+## `posts`
+
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `body`            | text      | not null                       |
+| `author_id`       | bigint    | not null, indexed, foreign key |
+| `neighborhood_id` | datetime  | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+--------------
+
+## `likes`
+
+--------------
+
+## `comments`
