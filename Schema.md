@@ -89,3 +89,27 @@
 * `belongs_to :neighborhood`
 
 --------------
+
+## `neighborhoods`
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | bigint    | not null, primary key |
+| `name`       | text      | not null              |
+| `zip_code`   | string    | not null              |
+| `created_at` | datetime  | not null, default now |
+
+--------------
+
+## `groups`
+
+
+--------------
+
+## `events`
+
+
+
+--------------
+
+## `classifieds`
