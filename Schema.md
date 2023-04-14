@@ -134,7 +134,7 @@
 | `description`     | text      | not null                       |
 | `location`        | string    | not null                       |
 | `price`           | int       | not null                       |
-| 'free'            | booleen   | not null                       |
+| `free`            | booleen   | not null                       |
 | `category`        | string    | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
