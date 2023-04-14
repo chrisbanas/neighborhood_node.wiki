@@ -24,6 +24,8 @@
 * `has_many :groups`
 * `has_many :events`
 * `has_many :classifieds`
+* `has_many :private_chats`
+* `has_many :polls`
 
 --------------
 
@@ -178,3 +180,45 @@
 * index on `[:author_id, :neighborhood_id], unique: true`
 * `belongs_to author`
 * `belongs_to :neighborhood`
+
+--------------
+
+## `private_chat`
+
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | bigint    | not null, primary key          |
+| `sender_id`    | bigint    | not null, indexed, foreign key |
+| `recipient_id` | bigint    | not null, indexed, foreign key |
+| `message`      | text      | not null                       |
+| `sent_at`      | datetime  | not null                       |
+| `read_at`      | datetime  | not null                       |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
+
+* `sender_id` references `users`
+* `recipient_id` references `users`
+* index on `[:sender_id, :recipient_id], unique: true`
+* `belongs_to sender_id`
+* `belongs_to recipient_id`
+
+
+--------------
+
+## `polls`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | bigint    | not null, primary key          |
+| `creator_id`  | bigint    | not null, indexed, foreign key |
+| `title`       | string    | not null                       |
+| `description` | text      | not null                       |
+| `options`     | JSON      | not null                       |
+| `start_at`    | datetime  | not null                       |
+| `end_at`      | datetime  | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
+* `creator_id` references `users`
+* index on `[:creator_id], unique: true`
+* `belongs_to creator`
