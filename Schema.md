@@ -21,6 +21,9 @@
 * `has_many :posts`
 * `has_many :comments`
 * `has_many :likes`
+* `has_many :groups`
+* `has_many :events`
+* `has_many :classifieds`
 
 --------------
 
@@ -99,10 +102,35 @@
 | `zip_code`   | string    | not null              |
 | `created_at` | datetime  | not null, default now |
 
+* `has_many :posts`
+* `has_many :comments`
+* `has_many :likes`
+* `has_many :groups`
+* `has_many :events`
+* `has_many :classifieds`
+
 --------------
 
 ## `groups`
 
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `creator_id`      | bigint    | not null, indexed, foreign key |
+| `neighborhood_id` | bigint    | not null, indexed, foreign key |
+| `location`        | string    | not null                       |
+| `private`         | booleen   | not null                       |
+| `public`          | booleen   | not null                       |
+| `title`           | string    | not null                       |
+| `description`     | text      | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+* `creator_id` references `users`
+* `neighborhood_id` references `neighborhood`
+* index on `[:creator_id, :neighborhood_id], unique: true`
+* `belongs_to creator`
+* `belongs_to :neighborhood`
 
 --------------
 
@@ -111,7 +139,7 @@
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `author_id`       | bigint    | not null, indexed, foreign key |
+| `creator_id`       | bigint    | not null, indexed, foreign key |
 | `neighborhood_id` | bigint    | not null, indexed, foreign key |
 | `title`           | string    | not null                       |
 | `description`     | text      | not null                       |
@@ -120,6 +148,12 @@
 | `end_time`        | datetime  | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
+* `creator_id` references `users`
+* `neighborhood_id` references `neighborhood`
+* index on `[:creator_id, :neighborhood_id], unique: true`
+* `belongs_to creator`
+* `belongs_to :neighborhood`
 
 --------------
 
@@ -138,3 +172,9 @@
 | `category`        | string    | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
+* `author_id` references `users`
+* `neighborhood_id` references `neighborhood`
+* index on `[:author_id, :neighborhood_id], unique: true`
+* `belongs_to author`
+* `belongs_to :neighborhood`
