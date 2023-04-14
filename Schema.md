@@ -183,7 +183,7 @@
 
 --------------
 
-## `private_chat`
+## `private_chats`
 
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
