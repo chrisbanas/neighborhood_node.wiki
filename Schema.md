@@ -37,7 +37,7 @@
 
 * `author_id` references `users`
 * `neighborhood_id` references `neighborhood`
-* index on [:author_id, :neighborhood_id], unique: true
+* index on `[:author_id, :neighborhood_id], unique: true`
 * `has_many :comments`
 * `has_many :likes`
 * `belongs_to author`
