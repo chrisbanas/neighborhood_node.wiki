@@ -60,6 +60,8 @@
 * `post_id` references `posts`
 * `neighborhood_id` references `neighborhood`
 * index on `[:post_id, :user_id, :neighborhood_id], unique: true`
+* `has_many :likes`
+* `has_one :post`
 * `belongs_to user`
 * `belongs_to post`
 * `belongs_to :neighborhood`
@@ -67,3 +69,23 @@
 --------------
 
 ## `comments`
+
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `user_id`         | bigint    | not null, indexed, foreign key |
+| `post_id`         | bigint    | not null, indexed, foreign key |
+| `neighborhood_id` | bigint    | not null, indexed, foreign key |
+| `content`         | text      | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+* `user_id` references `users`
+* `post_id` references `posts`
+* `neighborhood_id` references `neighborhood`
+* index on `[:post_id, :user_id, :neighborhood_id], unique: true`
+* `belongs_to user`
+* `belongs_to post`
+* `belongs_to :neighborhood`
+
+--------------
