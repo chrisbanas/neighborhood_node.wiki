@@ -17,6 +17,7 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* `has_one :neighborhood`
 * `has_many :posts`
 * `has_many :comments`
 * `has_many :likes`
@@ -35,6 +36,7 @@
 | `updated_at`      | datetime  | not null                       |
 
 * `author_id` references `users`
+* `neighborhood_id` references `neighborhood`
 * index on `author_id`
 * index on `neighborhood_id`
 * `has_many :comments`
@@ -49,11 +51,19 @@
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `body`            | text      | not null                       |
-| `author_id`       | bigint    | not null, indexed, foreign key |
+| `user_id`         | bigint    | not null, indexed, foreign key |
+| `post_id`         | bigint    | not null, indexed, foreign key |
 | `neighborhood_id` | datetime  | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
+* `user_id` references `users`
+* `post_id` references `posts`
+* `neighborhood_id` references `neighborhood`
+* index on `[:post_id, :user_id, :neighborhood_id], unique: true`
+* `belongs_to user`
+* `belongs_to post`
+* `belongs_to :neighborhood`
 
 --------------
 
