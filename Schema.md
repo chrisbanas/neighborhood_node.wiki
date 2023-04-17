@@ -42,7 +42,7 @@
 
 * `author_id` references `users`
 * `neighborhood_id` references `neighborhood`
-* index on `[:author_id, :neighborhood_id], unique: true`
+* index on `[:author_id, :neighborhood_id]`
 * `has_many :comments`
 * `has_many :likes`
 * `belongs_to author`
@@ -64,7 +64,7 @@
 * `user_id` references `users`
 * `post_id` references `posts`
 * `neighborhood_id` references `neighborhood`
-* index on `[:post_id, :user_id, :neighborhood_id], unique: true`
+* index on `[:post_id, :user_id, :neighborhood_id]`
 * `has_many :likes`
 * `has_one :post`
 * `belongs_to user`
@@ -88,7 +88,7 @@
 * `user_id` references `users`
 * `post_id` references `posts`
 * `neighborhood_id` references `neighborhood`
-* index on `[:post_id, :user_id, :neighborhood_id], unique: true`
+* index on `[:post_id, :user_id, :neighborhood_id]`
 * `belongs_to user`
 * `belongs_to post`
 * `belongs_to :neighborhood`
@@ -130,7 +130,7 @@
 
 * `creator_id` references `users`
 * `neighborhood_id` references `neighborhood`
-* index on `[:creator_id, :neighborhood_id], unique: true`
+* index on `[:creator_id, :neighborhood_id]`
 * `belongs_to creator`
 * `belongs_to :neighborhood`
 
@@ -153,7 +153,7 @@
 
 * `creator_id` references `users`
 * `neighborhood_id` references `neighborhood`
-* index on `[:creator_id, :neighborhood_id], unique: true`
+* index on `[:creator_id, :neighborhood_id]`
 * `belongs_to creator`
 * `belongs_to :neighborhood`
 
@@ -177,7 +177,7 @@
 
 * `author_id` references `users`
 * `neighborhood_id` references `neighborhood`
-* index on `[:author_id, :neighborhood_id], unique: true`
+* index on `[:author_id, :neighborhood_id]`
 * `belongs_to author`
 * `belongs_to :neighborhood`
 
@@ -198,7 +198,7 @@
 
 * `sender_id` references `users`
 * `recipient_id` references `users`
-* index on `[:sender_id, :recipient_id], unique: true`
+* index on `[:sender_id, :recipient_id]`
 * `belongs_to sender_id`
 * `belongs_to recipient_id`
 
@@ -220,5 +220,5 @@
 | `updated_at`  | datetime  | not null                       |
 
 * `creator_id` references `users`
-* index on `[:creator_id], unique: true`
+* index on `[:creator_id]`
 * `belongs_to creator`
