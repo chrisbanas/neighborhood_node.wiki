@@ -6,7 +6,7 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 ### 2. New account creation, login, and guest/demo login: (04/22/2023, 1 day)
 * Neighbors can sign up, sign in, log out
 * Neighbors can use a demo login to try the site
-* Neighbors can't use certain features without logging in (creating chirps & likes)
+* Neighbors can't use certain features without logging in (creating posts & likes)
 * Option to change the email address or password associated with the account
 * Option to delete or deactivate the account
 
@@ -24,11 +24,14 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 
 ### 5. Post, Like, Comment, Share, Upload, Geo Locate (04/25/2023, 1 day)
 * Neighbors can create posts
-* Neighbors can like posts and count will display
-* Neighbors can comment on posts
 * Neighbors can upload media to posts
 * Neighbors can tag geo location in posts
 
+### 5.1 Like
+* Neighbors can like posts and count will display
+
+### 5.2 Comment
+* Neighbors can comment on posts
 
 ### 6. Search (04/26/2023, 1 day)
 * A search bar at the top of the app or website for Neighbors to enter their search queries
