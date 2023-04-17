@@ -22,8 +22,6 @@
         authorId: 1,
         location: 'San Francisco, CA',
         timestamp: '2023-04-15T13:30:00',
-        comments: [1, 2],
-        likes: [1, 2]
       },
       2: {
         id: 2,
@@ -32,8 +30,6 @@
         authorId: 2,
         location: 'Los Angeles, CA',
         timestamp: '2023-04-16T10:00:00',
-        comments: [3],
-        likes: [3, 4]
       }
     },
     likes: {
