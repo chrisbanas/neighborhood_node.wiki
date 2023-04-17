@@ -26,12 +26,27 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 * Neighbors can create posts
 * Neighbors can upload media to posts
 * Neighbors can tag geo location in posts
+* CRUD
+     - Creation: create a post
+     - Reading: read a post
+     - Updating: update a post
+     - Deletion: delete a post
 
 ### 5.1 Like - CRUD
 * Neighbors can like posts and count will display
+* CRUD
+     - Creation: create a like
+     - Reading: read a like
+     - Updating: update a like
+     - Deletion: delete a like
 
 ### 5.2 Comment - CRUD
 * Neighbors can comment on posts
+* CRUD
+     - Creation: create a comment
+     - Reading: read a comment
+     - Updating: update a comment
+     - Deletion: delete a comment
 
 ### 6. Search (04/26/2023, 1 day)
 * A search bar at the top of the app or website for Neighbors to enter their search queries
