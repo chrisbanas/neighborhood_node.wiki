@@ -5,7 +5,7 @@
 | `id`              | bigint    | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
-| `age`             | int       | not null                  |
+| `birth_date`      | date      | not null                  |
 | `zip_code`        | string    | not null                  |
 | `bio`             | text      | not null                  |
 | `password_digest` | string    | not null                  |
@@ -121,8 +121,8 @@
 | `creator_id`      | bigint    | not null, indexed, foreign key |
 | `neighborhood_id` | bigint    | not null, indexed, foreign key |
 | `location`        | string    | not null                       |
-| `private`         | booleen   | not null                       |
-| `public`          | booleen   | not null                       |
+| `private`         | boolean   | not null                       |
+| `public`          | boolean   | not null                       |
 | `title`           | string    | not null                       |
 | `description`     | text      | not null                       |
 | `created_at`      | datetime  | not null                       |
@@ -170,7 +170,7 @@
 | `description`     | text      | not null                       |
 | `location`        | string    | not null                       |
 | `price`           | int       | not null                       |
-| `free`            | booleen   | not null                       |
+| `free`            | boolean   | not null                       |
 | `category`        | string    | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
