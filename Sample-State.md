@@ -1,106 +1,245 @@
-```{
+```js
+{
   entities: {
     users: {
       1: {
         id: 1,
-        name: 'John',
-        location: 'San Francisco, CA',
+        username: 'johndoe',
+        email: 'johndoe@example.com',
+        age: 35,
+        zipCode: '12345',
+        bio: 'I am a software engineer who loves hiking and playing guitar.',
+        neighborhoodId: 1,
         profileImageUrl: 'https://example.com/profile-images/john.jpg'
       },
       2: {
         id: 2,
-        name: 'Jane',
-        location: 'Los Angeles, CA',
+        username: 'janedoe',
+        email: 'janedoe@example.com',
+        age: 30,
+        zipCode: '67890',
+        bio: 'I am a teacher who enjoys reading and traveling.',
+        neighborhoodId: 2,
         profileImageUrl: 'https://example.com/profile-images/jane.jpg'
       }
     },
     posts: {
       1: {
         id: 1,
-        title: 'Lost Dog',
-        body: 'Lost dog near Golden Gate Park. Please help us find our beloved pet.',
+        body: 'I just went on a great hike in the neighborhood park!',
         authorId: 1,
-        location: 'San Francisco, CA',
-        timestamp: '2023-04-15T13:30:00',
+        neighborhoodId: 1,
+        postImageUrl: 'https://example.com/post-images/hike.jpg'
       },
       2: {
         id: 2,
-        title: 'Garage Sale',
-        body: 'Garage sale this weekend. Come check out our items!',
+        body: 'Does anyone know a good local restaurant for breakfast?',
         authorId: 2,
-        location: 'Los Angeles, CA',
-        timestamp: '2023-04-16T10:00:00',
+        neighborhoodId: 2,
+        postImageUrl: null
       }
     },
     likes: {
       1: {
         id: 1,
+        userId: 1,
         postId: 1,
-        userId: 1
+        neighborhoodId: 1
       },
       2: {
         id: 2,
+        userId: 2,
         postId: 1,
-        userId: 2
-      },
-      3: {
-        id: 3,
-        postId: 2,
-        userId: 1
-      },
-      4: {
-        id: 4,
-        postId: 2,
-        userId: 2
+        neighborhoodId: 1
       }
     },
     comments: {
       1: {
         id: 1,
-        postId: 1,
-        userId: 2,
-        text: 'I saw a similar dog in my neighborhood yesterday. I will keep an eye out.',
-        timestamp: '2023-04-15T14:00:00'
+        userId: 3,
+        postId: 2,
+        neighborhoodId: 5,
+        content: 'This is a comment',
+        commentImageUrl: 'https://example.com/comment-images/comment.jpg'
       },
       2: {
         id: 2,
-        postId: 1,
-        userId: 1,
-        text: 'Thank you so much!',
-        timestamp: '2023-04-15T14:30:00'
-      },
-      3: {
-        id: 3,
+        userId: 4,
         postId: 2,
-        userId: 1,
-        text: 'What kind of items will you be selling?',
-        timestamp: '2023-04-16T10:30:00'
+        neighborhoodId: 5,
+        content: 'Another comment',
+        commentImageUrl: 'https://example.com/comment-images/comment.jpg'
       }
     },
     neighborhoods: {
       1: {
         id: 1,
-        name: 'Mission District',
-        city: 'San Francisco',
-        state: 'CA'
+        name: 'Downtown',
+        zip_code: '12345'
       },
       2: {
         id: 2,
-        name: 'Westwood',
-        city: 'Los Angeles',
-        state: 'CA'
+        name: 'Uptown',
+        zip_code: '67890'
       }
     },
     groups: {
       1: {
         id: 1,
-        name: 'Mission District Foodies',
-        neighborhoodId: 1,
-        description: 'A group for food lovers in the Mission District'
+        creator_id: 123,
+        neighborhood_id: 1,
+        location: '123 Main St',
+        private: true,
+        public: false,
+        title: 'Book Club',
+        description: 'A group for book lovers',
+        groupImageUrl: 'https://example.com/group-images/book_club.jpg'
       },
       2: {
         id: 2,
-        name: 'Westwood Book Club',
-        neighborhoodId: 2,
-        description: 'A book club for
+        creator_id: 456,
+        neighborhood_id: 2,
+        location: '456 Elm St',
+        private: false,
+        public: true,
+        title: 'Dog Owners Group',
+        description: 'A group for dog owners in the area',
+        groupImageUrl: 'https://example.com/group-images/dog_owners_group.jpg'
+      }
+    },
+    events: {
+      1: {
+        id: 1,
+        creator_id: 2,
+        neighborhood_id: 1,
+        title: 'Community Cleanup',
+        description: 'Join us for a community cleanup event!',
+        location: 'Central Park',
+        start_time: '2023-05-01T10:00:00Z',
+        end_time: '2023-05-01T12:00:00Z',
+        eventImageUrl: 'https://example.com/event-images/community_cleanup.jpg'
+      },
+      2: {
+        id: 2,
+        creator_id: 1,
+        neighborhood_id: 2,
+        title: 'Movie Night',
+        description: 'Join us for a movie night in the park!',
+        location: 'Uptown Park',
+        start_time: '2023-05-05T20:00:00Z',
+        end_time: '2023-05-05T23:00:00Z',
+        eventImageUrl: 'https://example.com/event-images/movie_night.jpg'
+      }
+    }
+    classifieds: {
+      1: {
+        id: 1,
+        author_id: 2,
+        neighborhood_id: 1,
+        title: 'Sofa for sale',
+        description: 'Comfortable and in good condition.',
+        location: '123 Main St',
+        price: 300,
+        free: false,
+        category: 'Furniture',
+        classifiedsImageUrl: 'https://example.com/classifieds-images/sofa.jpg'
+      },
+      2: {
+        id: 2,
+        author_id: 3,
+        neighborhood_id: 2,
+        title: 'Bike for free',
+        description: 'In need of some repairs.',
+        location: '456 Elm St',
+        price: 0,
+        free: true,
+        category: 'Transportation',
+        classifiedsImageUrl: 'https://example.com/classifieds-images/bike.jpg'
+      }
+    },
+    privateChats: {
+      1: {
+        id: 1,
+        sender_id: 1,
+        recipient_id: 2,
+        message: 'Hey, how are you?',
+        sent_at: '2023-04-15T15:00:00Z',
+        read_at: '2023-04-15T16:00:00Z'
+      },
+      2: {
+        id: 2,
+        sender_id: 3,
+        recipient_id: 1,
+        message: 'Can you help me with this project?',
+        sent_at: '2023-04-15T17:00:00Z',
+        read_at: null
+      }
+    }
+    polls: {
+      1: {
+        id: 1,
+        creator_id: 1,
+        title: "Best Pizza in Town",
+        description: "Vote for your favorite pizza place in town",
+        options: [
+          {
+            id: 1,
+            label: "Joe's Pizza",
+            votes: [1, 2, 3]
+          },
+          {
+            id: 2,
+            label: "Tony's Pizza",
+            votes: [4, 5]
+          },
+          {
+            id: 3,
+            label: "Mario's Pizza",
+            votes: []
+          }
+        ],
+        start_at: '2023-04-15T12:00:00Z',
+        end_at: '2023-04-16T12:00:00Z'
+      },
+      2: {
+        id: 2,
+        creator_id: 2,
+        title: "Favorite Color",
+        description: "Vote for your favorite color",
+        options: [
+          {
+            id: 1,
+            label: "Red",
+            votes: [1, 2, 3]
+          },
+          {
+            id: 2,
+            label: "Blue",
+            votes: [4, 5]
+          },
+          {
+            id: 3,
+            label: "Green",
+            votes: [6]
+          }
+        ],
+        start_at: '2023-04-14T12:00:00Z',
+        end_at: '2023-04-16T12:00:00Z'
+      }
+    },
+    ui: {
+      currentUserId: 1,
+      loading : true / false,
+      isFetching: false,
+      error: null
+    },
+    errors: {
+      login: ["Incorrect username/password combination"],
+      postForm: ["Post cannot be blank"]
+    },
+    session: {
+      session: { currentUserId: 1 }
+    }
+  }
+}
 ```
