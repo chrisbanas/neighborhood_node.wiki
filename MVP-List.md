@@ -22,15 +22,15 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 * A personalized news feed that displays posts, updates, and events from the Neighbor's neighborhood and groups.
 * Algorithms that suggest relevant content based on the Neighbor's activity, search history, and preferences
 
-### 5. Post, Share, Upload, Geo Locate (04/25/2023, 1 day)
+### 5. Post, Share, Upload, Geo Locate (04/25/2023, 1 day) - CRUD
 * Neighbors can create posts
 * Neighbors can upload media to posts
 * Neighbors can tag geo location in posts
 
-### 5.1 Like
+### 5.1 Like - CRUD
 * Neighbors can like posts and count will display
 
-### 5.2 Comment
+### 5.2 Comment - CRUD
 * Neighbors can comment on posts
 
 ### 6. Search (04/26/2023, 1 day)
