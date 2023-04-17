@@ -32,7 +32,7 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
      - Updating: update a post
      - Deletion: delete a post
 
-### 5.1 Like - CRUD
+### 5.1 Like (04/25/2023, 1 day) - CRUD
 * Neighbors can like posts and count will display
 * CRUD
      - Creation: create a like
@@ -40,7 +40,7 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
      - Updating: update a like
      - Deletion: delete a like
 
-### 5.2 Comment - CRUD
+### 5.2 Comment (04/25/2023, 1 day) - CRUD
 * Neighbors can comment on posts
 * CRUD
      - Creation: create a comment
