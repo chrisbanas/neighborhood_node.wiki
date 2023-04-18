@@ -75,19 +75,19 @@
       1: {
         id: 1,
         name: 'Downtown',
-        zip_code: '12345'
+        zipCode: '12345'
       },
       2: {
         id: 2,
         name: 'Uptown',
-        zip_code: '67890'
+        zipCode: '67890'
       }
     },
     groups: {
       1: {
         id: 1,
-        creator_id: 123,
-        neighborhood_id: 1,
+        creatorId: 123,
+        neighborhoodId: 1,
         location: '123 Main St',
         private: true,
         public: false,
@@ -97,8 +97,8 @@
       },
       2: {
         id: 2,
-        creator_id: 456,
-        neighborhood_id: 2,
+        creatorId: 456,
+        neighborhoodId: 2,
         location: '456 Elm St',
         private: false,
         public: true,
@@ -110,32 +110,32 @@
     events: {
       1: {
         id: 1,
-        creator_id: 2,
-        neighborhood_id: 1,
+        creatorId: 2,
+        neighborhoodId: 1,
         title: 'Community Cleanup',
         description: 'Join us for a community cleanup event!',
         location: 'Central Park',
-        start_time: '2023-05-01T10:00:00Z',
-        end_time: '2023-05-01T12:00:00Z',
+        startTime: '2023-05-01T10:00:00Z',
+        endTime: '2023-05-01T12:00:00Z',
         eventImageUrl: 'https://example.com/event-images/community_cleanup.jpg'
       },
       2: {
         id: 2,
-        creator_id: 1,
-        neighborhood_id: 2,
+        creatorId: 1,
+        neighborhoodId: 2,
         title: 'Movie Night',
         description: 'Join us for a movie night in the park!',
         location: 'Uptown Park',
-        start_time: '2023-05-05T20:00:00Z',
-        end_time: '2023-05-05T23:00:00Z',
+        startTime: '2023-05-05T20:00:00Z',
+        endTime: '2023-05-05T23:00:00Z',
         eventImageUrl: 'https://example.com/event-images/movie_night.jpg'
       }
     }
     classifieds: {
       1: {
         id: 1,
-        author_id: 2,
-        neighborhood_id: 1,
+        authorId: 2,
+        neighborhoodId: 1,
         title: 'Sofa for sale',
         description: 'Comfortable and in good condition.',
         location: '123 Main St',
@@ -146,8 +146,8 @@
       },
       2: {
         id: 2,
-        author_id: 3,
-        neighborhood_id: 2,
+        authorId: 3,
+        neighborhoodId: 2,
         title: 'Bike for free',
         description: 'In need of some repairs.',
         location: '456 Elm St',
@@ -160,25 +160,25 @@
     privateChats: {
       1: {
         id: 1,
-        sender_id: 1,
-        recipient_id: 2,
+        senderId: 1,
+        recipientId: 2,
         message: 'Hey, how are you?',
-        sent_at: '2023-04-15T15:00:00Z',
-        read_at: '2023-04-15T16:00:00Z'
+        sentAt: '2023-04-15T15:00:00Z',
+        readAt: '2023-04-15T16:00:00Z'
       },
       2: {
         id: 2,
-        sender_id: 3,
-        recipient_id: 1,
+        senderId: 3,
+        recipientId: 1,
         message: 'Can you help me with this project?',
-        sent_at: '2023-04-15T17:00:00Z',
-        read_at: null
+        sentAt: '2023-04-15T17:00:00Z',
+        readAt: null
       }
     }
     polls: {
       1: {
         id: 1,
-        creator_id: 1,
+        creatorId: 1,
         title: "Best Pizza in Town",
         description: "Vote for your favorite pizza place in town",
         options: [
@@ -198,12 +198,12 @@
             votes: []
           }
         ],
-        start_at: '2023-04-15T12:00:00Z',
-        end_at: '2023-04-16T12:00:00Z'
+        startAt: '2023-04-15T12:00:00Z',
+        endAt: '2023-04-16T12:00:00Z'
       },
       2: {
         id: 2,
-        creator_id: 2,
+        creatorId: 2,
         title: "Favorite Color",
         description: "Vote for your favorite color",
         options: [
@@ -223,8 +223,8 @@
             votes: [6]
           }
         ],
-        start_at: '2023-04-14T12:00:00Z',
-        end_at: '2023-04-16T12:00:00Z'
+        startAt: '2023-04-14T12:00:00Z',
+        endAt: '2023-04-16T12:00:00Z'
       }
     },
     ui: {
