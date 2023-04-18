@@ -26,4 +26,5 @@
 * POST /api/likes - like a post
 * DELETE /api/likes/:id - unlike a post
 
-Note: likes do not include a GET route because these routes will render the `api/posts/show.json.jbuilder` view. See [Sample State](https://github.com/chrisbanas/neighborhood_node/wiki/sample-state).
+Note: likes do not include a GET route because these routes will render the `api/posts/show.json.jbuilder` view. 
+See [Sample State](https://github.com/chrisbanas/neighborhood_node/wiki/sample-state).
