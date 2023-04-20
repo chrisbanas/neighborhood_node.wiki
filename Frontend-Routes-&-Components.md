@@ -1,44 +1,56 @@
-root to: `splash#index`
+### Root
 
-### Session routes
-* get `/login` to: `session#new` as: `login`
-* post `/login` to: `session#create` as: `login`
-* delete `/logout` to: `session#destroy` as `logout`
-* get `/signup` to: `session#new` as: `signUp`
-* post `/signup` to: `session#create` as: `signIn`
+* `<Route exact path="/" component={Splash} />`
 
-### User profile routes
-* get `/users/:id` to: `profile#show` as: `profile`
-* get `/users/:id/edit` to: `profile#edit` as: `editProfile`
-* patch `/users/:id` to: `profile#update` as: `updateProfile`
-* delete `/users/:id` to: `profile#destroy` as: `deleteProfile`
+### Session
 
-### Post routes
-* get `/feed` to: `post#index` as: `newsFeed`
-* get `/posts` to: `post#index` as: `posts`
-* get `/posts/new` to: `posts#new` as: `newPost`
-* get `/posts/:id` to: `posts#show` as: `post`
-* get `/posts/:id/edit` to: `posts#edit` as: `editPost`
+* `<Route exact path="/login" component={SessionForm} />`
+* `<Route exact path="/signup" component={SessionForm} />`
+* `<Route exact path="/logout" component={SessionForm} />`
 
-### Group routes
-* get `/groups` to: `group#index` as: `groups`
-* get `/groups/new` to: `groups#new` as: `newGroup`
-* get `/groups/:id` to: `groups#show` as: `group`
-* get `/groups/:id/edit` to: `groups#edit` as: `editGroup`
+### User
 
-### Classified routes
-* get `/classifieds` to: `classified#index` as: `classifieds`
-* get `/classifieds/new` to: `classifieds#new` as: `newClassified`
-* get `/classifieds/:id` to: `classifieds#show` as: `classified`
-* get `/classifieds/:id/edit` to: `classifieds#edit` as: `editClassified`
+* <Route exact path="/users/:userId" component={ProfileComponent} />
+* <Route exact path="/users/:userId/edit" component={ProfileForm} />
+* <Route exact path="/users/:userId/delete" component={DeleteProfile} />
 
-### Event routes
-* get `/events` to: `event#index` as: `events`
-* get `/events/new` to: `events#new` as: `newEvent`
-* get `/events/:id` to: `events#show` as: `event`
-* get `/events/:id/edit` to: `events#edit` as: `editEvent`
+### Posts
 
-### Private message routes
-* get `/private_messages` to: `private_message#index` as: `privateMessages`
-* get `/private_messages/new` to: `private_messages#new` as: `newPrivateMessage`
-* get `/private_messages/:id` to: `private_messages#show` as: `privateMessage`
+* `<Route exact path="/feed" component={Posts} />`
+* `<Route exact path="/posts" component={Posts} />`
+* `<Route exact path="/posts/new" component={NewPost} />`
+* `<Route exact path="/posts/:postId" component={Post} />`
+* `<Route exact path="/posts/:postId/edit" component={EditPost} />`
+* `<Route exact path="/posts/:postId/delete" component={DeletePost} />`
+
+### Groups
+
+* `<Route exact path="/groups" component={Groups} />`
+* `<Route exact path="/groups/new" component={NewGroup} />`
+* `<Route exact path="/groups/:groupId" component={Group} />`
+* `<Route exact path="/groups/:groupId/edit" component={EditGroup} />`
+* `<Route exact path="/groups/:groupId/delete" component={DeleteGroup} />`
+
+### Classifieds
+
+* `<Route exact path="/classifieds" component={Classifieds} />`
+* `<Route exact path="/classifieds/new" component={NewClassified} />`
+* `<Route exact path="/classifieds/:classifiedId" component={Classified} />`
+* `<Route exact path="/classifieds/:classifiedId/edit" component={EditClassified} />`
+* `<Route exact path="/classifieds/:classifiedId/delete" component={DeleteClassified} />`
+
+
+### Events
+
+* `<Route exact path="/events" component={Events} />`
+* `<Route exact path="/events/new" component={NewEvent} />`
+* `<Route exact path="/events/:eventId" component={Event} />`
+* `<Route exact path="/events/:eventId/edit" component={EditEvent} />`
+* `<Route exact path="/events/:eventId/delete" component={DeleteEvent} />`
+
+### Private Messages
+* `<Route exact path="/privateMessages" component={PrivateMessages} />`
+* `<Route exact path="/privateMessages/new" component={NewPrivateMessage} />`
+* `<Route exact path="/privateMessages/:privateMessageId" component={PrivateMessage} />`
+* `<Route exact path="/privateMessages/:privateMessageId/edit" component={EditPrivateMessage} />`
+* `<Route exact path="/privateMessages/:privateMessageId/delete" component={DeletePrivateMessage} />`
