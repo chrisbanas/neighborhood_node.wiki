@@ -10,19 +10,7 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 * Option to change the email address or password associated with the account
 * Option to delete or deactivate the account
 
-### 3. Neighbor Dashboard & Profile: (04/23/2023, 1 day)
-* Option for Neighbors to upload a profile picture
-* Automatic cropping and resizing of images to fit
-* Option to change or remove the profile picture
-* Option for Neighbors to add personal information such as their name, address, and phone number
-* Option for Neighbors to write a short bio to introduce themselves to the community
-* Character limit to keep bios concise
-
-### 4. News Feed: (04/24/2023, 1 day)
-* A personalized news feed that displays posts, updates, and events from the Neighbor's neighborhood and groups.
-* Algorithms that suggest relevant content based on the Neighbor's activity, search history, and preferences
-
-### 5. Post, Share, Upload, Geo Locate (04/25/2023, 1 day) - CRUD
+### 3. Post, Share, Upload, Geo Locate (04/25/2023, 1 day) - CRUD
 * Neighbors can create posts
 * Neighbors can upload media to posts
 * Neighbors can tag geo location in posts
@@ -32,7 +20,7 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
      - Updating: update a post
      - Deletion: delete a post
 
-### 5.1 Like (04/25/2023, 1 day) - CRUD
+### 3.1 Like (04/25/2023, 1 day) - CRUD
 * Neighbors can like posts and count will display
 * CRUD
      - Creation: create a like
@@ -40,7 +28,7 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
      - Updating: update a like
      - Deletion: delete a like
 
-### 5.2 Comment (04/25/2023, 1 day) - CRUD
+### 3.2 Comment (04/25/2023, 1 day) - CRUD
 * Neighbors can comment on posts
 * CRUD
      - Creation: create a comment
@@ -48,12 +36,23 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
      - Updating: update a comment
      - Deletion: delete a comment
 
+### 4. Neighbor Dashboard & Profile: (04/23/2023, 1 day)
+* Option for Neighbors to upload a profile picture
+* Automatic cropping and resizing of images to fit
+* Option to change or remove the profile picture
+* Option for Neighbors to add personal information such as their name, address, and phone number
+* Option for Neighbors to write a short bio to introduce themselves to the community
+* Character limit to keep bios concise
+
+### 5. News Feed: (04/24/2023, 1 day)
+* A personalized news feed that displays posts, updates, and events from the Neighbor's neighborhood and groups.
+* Algorithms that suggest relevant content based on the Neighbor's activity, search history, and preferences
+
 ### 6. Search (04/26/2023, 1 day)
 * A search bar at the top of the app or website for Neighbors to enter their search queries
 * Neighbors can search the website for content that contains the values they entered in the search
 * Ability to search for keywords or phrases related to the Neighbor's search query
 * Intelligent search suggestions that appear as the Neighbor types to help refine the search
-
 
 ### 7. Production README (05/05/23, 0.5 days)
 
@@ -87,4 +86,3 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 * Option to create, manage, and promote local events
 * Event calendar for Neighbors to browse and RSVP to events
 * Option to share events on social media
-
