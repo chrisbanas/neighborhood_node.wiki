@@ -18,9 +18,9 @@
 
 * `<Route exact path="/feed" component={Posts} />`
 * `<Route exact path="/posts" component={Posts} />`
-* `<Route exact path="/posts/new" component={NewPost} />`
+* `<Route exact path="/posts/new" component={NewPost} />` - modal
 * `<Route exact path="/posts/:postId" component={Post} />`
-* `<Route exact path="/posts/:postId/edit" component={EditPost} />`
+* `<Route exact path="/posts/:postId/edit" component={EditPost} />` - modal
 * `<Route exact path="/posts/:postId/delete" component={DeletePost} />`
 
 ### Groups
