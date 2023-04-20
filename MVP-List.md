@@ -4,6 +4,7 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 * I would like to try hosting on AWS, or even Heroku if you recommend it. I don't mind if I have to pay a little as I do not want to use Render or its free tier after seeing how bad it was during the JS project. 
 
 ### 2. New account creation, login, and guest/demo login: (04/22/2023, 1 day)
+* Neighbors will sign up by selecting a neighborhood from a dropdown list as it may be too much work to load in all data for the U.S.
 * Neighbors can sign up, sign in, log out
 * Neighbors can use a demo login to try the site
 * Neighbors can't use certain features without logging in (creating posts & likes)
