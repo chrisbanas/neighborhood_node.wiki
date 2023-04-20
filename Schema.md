@@ -1,23 +1,42 @@
+## `neighborhoods`
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | bigint    | not null, primary key |
+| `name`       | text      | not null              |
+| `zip_code`   | string    | not null              |
+| `created_at` | datetime  | not null, default now |
+
+* `has_many :posts`
+* `has_many :comments`
+* `has_many :likes`
+* `has_many :groups`
+* `has_many :events`
+* `has_many :classifieds`
+
+--------------
+
 ## `users`
 
-| column name       | data type | details                   |
-|-------------------|-----------|---------------------------|
-| `id`              | bigint    | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
-| `email`           | string    | not null, indexed, unique |
-| `birth_date`      | date      | not null                  |
-| `zip_code`        | string    | not null                  |
-| `bio`             | text      | not null                  |
-| `password_digest` | string    | not null                  |
-| `session_token`   | string    | not null, indexed, unique |
-| `create_at`       | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
-| `last_login`      | datetime  | not null                  |
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `username`        | string    | not null, indexed, unique      |
+| `email`           | string    | not null, indexed, unique      |
+| `birth_date`      | date      | not null                       |
+| `zip_code`        | string    | not null                       |
+| `bio`             | text      | not null                       |
+| `password_digest` | string    | not null                       |
+| `session_token`   | string    | not null, indexed, unique      |
+| `neighborhood_id` | bigint    | not null, indexed, foreign key |
+| `create_at`       | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+| `last_login`      | datetime  | not null                       |
 
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* `has_one :neighborhood`
+* `belongs_to :neighborhood`
 * `has_many :posts`
 * `has_many :comments`
 * `has_many :likes`
@@ -37,6 +56,7 @@
 | `body`            | text      | not null                       |
 | `author_id`       | bigint    | not null, indexed, foreign key |
 | `neighborhood_id` | bigint    | not null, indexed, foreign key |
+| `location`        | text      | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -50,7 +70,7 @@
 
 --------------
 
-## `likes`
+## `likes` Will be polymorphic for nested likes in comments of comments
 
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
@@ -75,15 +95,17 @@
 
 ## `comments`
 
-| column name       | data type | details                        |
-|-------------------|-----------|--------------------------------|
-| `id`              | bigint    | not null, primary key          |
-| `user_id`         | bigint    | not null, indexed, foreign key |
-| `post_id`         | bigint    | not null, indexed, foreign key |
-| `neighborhood_id` | bigint    | not null, indexed, foreign key |
-| `content`         | text      | not null                       |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| column name          | data type | details                        |
+|----------------------|-----------|--------------------------------|
+| `id`                 | bigint    | not null, primary key          |
+| `user_id`            | bigint    | not null, indexed, foreign key |
+| `post_id`            | bigint    | not null, indexed, foreign key |
+| `neighborhood_id`    | bigint    | not null, indexed, foreign key |
+| `parrent_comment_id` | bigint    | not null, indexed,             |
+| `content`            | text      | not null                       |
+| `location`           | text      | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
 
 * `user_id` references `users`
 * `post_id` references `posts`
@@ -92,24 +114,6 @@
 * `belongs_to user`
 * `belongs_to post`
 * `belongs_to :neighborhood`
-
---------------
-
-## `neighborhoods`
-
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | bigint    | not null, primary key |
-| `name`       | text      | not null              |
-| `zip_code`   | string    | not null              |
-| `created_at` | datetime  | not null, default now |
-
-* `has_many :posts`
-* `has_many :comments`
-* `has_many :likes`
-* `has_many :groups`
-* `has_many :events`
-* `has_many :classifieds`
 
 --------------
 
