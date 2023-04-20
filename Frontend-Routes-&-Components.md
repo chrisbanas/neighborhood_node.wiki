@@ -10,9 +10,9 @@
 
 ### User
 
-* <Route exact path="/users/:userId" component={ProfileComponent} />
-* <Route exact path="/users/:userId/edit" component={ProfileForm} />
-* <Route exact path="/users/:userId/delete" component={DeleteProfile} />
+* `<Route exact path="/users/:userId" component={ProfileComponent} />`
+* `<Route exact path="/users/:userId/edit" component={ProfileForm} />`
+* `<Route exact path="/users/:userId/delete" component={DeleteProfile} />`
 
 ### Posts
 
