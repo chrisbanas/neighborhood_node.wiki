@@ -29,6 +29,7 @@
         body: 'I just went on a great hike in the neighborhood park!',
         authorId: 1,
         neighborhoodId: 1,
+        location: GPS coordinates,
         postImageUrl: 'https://example.com/post-images/hike.jpg'
       },
       2: {
@@ -36,6 +37,7 @@
         body: 'Does anyone know a good local restaurant for breakfast?',
         authorId: 2,
         neighborhoodId: 2,
+        location: GPS coordinates,
         postImageUrl: null
       }
     },
@@ -44,13 +46,11 @@
         id: 1,
         userId: 1,
         postId: 1,
-        neighborhoodId: 1
       },
       2: {
         id: 2,
         userId: 2,
         postId: 1,
-        neighborhoodId: 1
       }
     },
     comments: {
@@ -58,16 +58,16 @@
         id: 1,
         userId: 3,
         postId: 2,
-        neighborhoodId: 5,
         content: 'This is a comment',
+        location: GPS coordinates,
         commentImageUrl: 'https://example.com/comment-images/comment.jpg'
       },
       2: {
         id: 2,
         userId: 4,
         postId: 2,
-        neighborhoodId: 5,
         content: 'Another comment',
+        location: GPS coordinates,
         commentImageUrl: 'https://example.com/comment-images/comment.jpg'
       }
     },
@@ -230,6 +230,7 @@
     ui: {
       currentUserId: 1,
       loading : true / false,
+      modal: true/false,
       isFetching: false,
       error: null
     },
