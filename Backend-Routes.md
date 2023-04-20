@@ -15,8 +15,8 @@
 * Create: `POST /api/session` - log in
 * Delete: `DELETE /api/session` - log out
 
-### `posts`
-* Index: `GET /api/posts` - returns relevant posts (filtered by `data/params`)
+### `posts` - will get likes and comments at the same time
+* Index: `GET /api/:neighborhood_id/posts` - returns relevant posts (filtered by `data/params`)
 * Show: `GET /api/posts/:id` - returns post
 * Create: `POST /api/posts` - creates a post
 * Update: `PATCH /api/posts/:id` - edit a post
@@ -27,11 +27,9 @@
 * Delete: `DELETE /api/likes/:id` - unlike a post
 
 ### `comments`
-* Index: `GET /api/posts/:post_id/comments` - Returns all comments for a post
-* Show: `GET /api/posts/:post_id/comments/:id` - Returns a single comment for a post
-* Create: `POST /api/posts/:post_id/comments` - Creates a comment for a post
-* Update: `PATCH/PUT /api/posts/:post_id/comments/:id` - Edits a comment for a post
-* Delete: `DELETE /api/posts/:post_id/comments/:id` - Removes a comment for a post
+* Create: `POST /api/comments` - Creates a comment for a post
+* Update: `PATCH/PUT /api/comments/:id` - Edits a comment for a post
+* Delete: `DELETE /api/comments/:id` - Removes a comment for a post
 
 ### `neighborhoods`
 * Index: `GET /api/neighborhoods` - Returns all neighborhoods
