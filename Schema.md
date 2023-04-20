@@ -99,7 +99,7 @@
 | `user_id`            | bigint    | not null, indexed, foreign key |
 | `post_id`            | bigint    | not null, indexed, foreign key |
 | `neighborhood_id`    | bigint    | not null, indexed, foreign key |
-| `parrent_comment_id` | bigint    | not null, indexed,             |
+| `parrent_comment_id` | bigint    | indexed                        |
 | `content`            | text      | not null                       |
 | `location`           | text      | not null                       |
 | `created_at`         | datetime  | not null                       |
@@ -109,6 +109,7 @@
 * `post_id` references `posts`
 * `neighborhood_id` references `neighborhood`
 * index on `[:post_id, :user_id, :neighborhood_id]`
+* `has_many :replies`
 * `belongs_to user`
 * `belongs_to post`
 * `belongs_to :neighborhood`
