@@ -21,21 +21,21 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
      - Updating: update a post
      - Deletion: delete a post
 
-### 4. Like (04/24/2023, 1 day) - CRUD
-* Neighbors can like posts and count will display
-* CRUD
-     - Creation: create a like
-     - Reading: read a like
-     - Updating: update a like
-     - Deletion: delete a like
-
-### 5. Comment (04/25/2023, 1 day) - CRUD
+### 4. Comment (04/25/2023, 1 day) - CRUD
 * Neighbors can comment on posts
 * CRUD
      - Creation: create a comment
      - Reading: read a comment
      - Updating: update a comment
      - Deletion: delete a comment
+
+### 5. Like (04/24/2023, 1 day) - CRUD
+* Neighbors can like posts and count will display
+* CRUD
+     - Creation: create a like
+     - Reading: read a like
+     - Updating: update a like
+     - Deletion: delete a like
 
 ### 6. Neighbor Dashboard & Profile: (04/26/2023, 1 day)
 * Option for Neighbors to upload a profile picture
