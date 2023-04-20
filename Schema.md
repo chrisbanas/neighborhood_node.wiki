@@ -8,8 +8,6 @@
 | `created_at` | datetime  | not null, default now |
 
 * `has_many :posts`
-* `has_many :comments`
-* `has_many :likes`
 * `has_many :groups`
 * `has_many :events`
 * `has_many :classifieds`
