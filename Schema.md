@@ -4,7 +4,6 @@
 |--------------|-----------|-----------------------|
 | `id`         | bigint    | not null, primary key |
 | `name`       | text      | not null, unique      |
-| `state`      | text      | not null, unique      |
 | `created_at` | datetime  | not null              |
 
 * `has_many :users`
