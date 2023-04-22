@@ -4,20 +4,14 @@
     users: {
       1: {
         id: 1,
-        username: 'johndoe',
         email: 'johndoe@example.com',
-        birthDate: '2000-05-01',
-        zipCode: '12345',
         bio: 'I am a software engineer who loves hiking and playing guitar.',
         neighborhoodId: 1,
         profileImageUrl: 'https://example.com/profile-images/john.jpg'
       },
       2: {
         id: 2,
-        username: 'janedoe',
         email: 'janedoe@example.com',
-        birthDate: '1985-12-26',
-        zipCode: '67890',
         bio: 'I am a teacher who enjoys reading and traveling.',
         neighborhoodId: 2,
         profileImageUrl: 'https://example.com/profile-images/jane.jpg'
@@ -75,12 +69,10 @@
       1: {
         id: 1,
         name: 'Downtown',
-        zipCode: '12345'
       },
       2: {
         id: 2,
         name: 'Uptown',
-        zipCode: '67890'
       }
     },
     groups: {
