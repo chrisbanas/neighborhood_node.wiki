@@ -53,7 +53,8 @@
 | `body`            | text      | not null                       |
 | `author_id`       | bigint    | not null, indexed, foreign key |
 | `neighborhood_id` | bigint    | not null, indexed, foreign key |
-| `location`        | text      |                                |
+| `latitude`        | float     |                                |
+| `longitude`       | float     |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
