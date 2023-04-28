@@ -98,7 +98,6 @@
 | `id`                 | bigint    | not null, primary key          |
 | `author_id`          | bigint    | not null, indexed, foreign key |
 | `post_id`            | bigint    | not null, indexed, foreign key |
-| `neighborhood_id`    | bigint    | not null, indexed, foreign key |
 | `parrent_comment_id` | bigint    | indexed                        |
 | `content`            | text      | not null                       |
 | `latitude`           | float     |                                |
