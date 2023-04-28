@@ -111,6 +111,7 @@
 * `neighborhood_id` references `neighborhood`
 * index on `[:post_id, :user_id, :neighborhood_id]`
 * `has_many :replies`
+* `has_many :likes`
 * `belongs_to user`
 * `belongs_to post`
 * `belongs_to :neighborhood`
