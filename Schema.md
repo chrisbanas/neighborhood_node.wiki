@@ -7,7 +7,6 @@
 | `created_at` | datetime  | not null              |
 
 * `validates :name, presence: true`
-
 * `has_many :users`
 * `has_many :posts`
 
@@ -38,7 +37,6 @@
         uniqueness: true,
         length: { in: 3..255 },
         format: { with: URI::MailTo::EMAIL_REGEXP, message:  "can't be an email" }`
-
 * `belongs_to :neighborhood`
 * `has_many :posts`
 * `has_many :comments`
