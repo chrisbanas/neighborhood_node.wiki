@@ -32,11 +32,7 @@
 * `validates :password, length: { in: 6..255 }, allow_nil: true`
 * `validates :first_name, presence: true`
 * `validates :last_name, presence: true`
-* `validates :email,
-        presence: true,
-        uniqueness: true,
-        length: { in: 3..255 },
-        format: { with: URI::MailTo::EMAIL_REGEXP, message:  "can't be an email" }`
+* `validates :email, presence: true, uniqueness: true, length: { in: 3..255 }, format: { with: URI::MailTo::EMAIL_REGEXP, message:  "can't be an email" }`
 * `belongs_to :neighborhood`
 * `has_many :posts`
 * `has_many :comments`
@@ -100,17 +96,18 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-* `author_id` references `users`
-* `post_id` references `posts`
-* `neighborhood_id` references `neighborhood`
-* index on `[:post_id, :user_id, :neighborhood_id]`
+* `validates :body, :author_id, :post_id, presence: true`
+* `belongs_to :author`
+* `belongs_to :post`
+* `belongs_to :parent_comment`
 * `has_many :replies`
-* `has_many :likes`
-* `belongs_to user`
-* `belongs_to post`
-* `belongs_to :neighborhood`
+* `has_many :likes` - Polymorphic
+* `has_one :parent_commenter`
+* `has_many_attached :photos`
 
 --------------
+
+# Bonus
 
 ## `groups`
 
