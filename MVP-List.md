@@ -48,7 +48,7 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 
 ### 10. Bonus (04/29/2023 - 05/04/2023, 8 days)
 
-### Neighbor Dashboard & Profile: (04/26/2023, 1 day)
+#### Neighbor Dashboard & Profile: (04/26/2023, 1 day)
 * Option for Neighbors to upload a profile picture
 * Automatic cropping and resizing of images to fit
 * Option to change or remove the profile picture
@@ -56,7 +56,7 @@ Neighborhood Node, a Nextdoor clone, is a hyperlocal social networking service f
 * Option for Neighbors to write a short bio to introduce themselves to the community
 * Character limit to keeping bios concise
 
-### Search (04/28/2023, 1 day)
+#### Search (04/28/2023, 1 day)
 * A search bar at the top of the app or website for Neighbors to enter their search queries
 * Neighbors can search the website for content that contains the values they entered in the search
 * Ability to search for keywords or phrases related to the Neighbor's search query
