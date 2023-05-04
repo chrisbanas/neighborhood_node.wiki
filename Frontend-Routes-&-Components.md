@@ -1,18 +1,10 @@
-### Root
+### Root - this is where the signup happens
 
-* `<Route exact path="/" component={Splash} />`
+* `<Route exact path={"/"}> <Splash /> </Route>`
 
 ### Session
 
 * `<Route exact path="/login" component={SessionForm} />`
-* `<Route exact path="/signup" component={SessionForm} />`
-* `<Route exact path="/logout" component={SessionForm} />`
-
-### User
-
-* `<Route exact path="/users/:userId" component={ProfileComponent} />`
-* `<Route exact path="/users/:userId/edit" component={ProfileForm} />`
-* `<Route exact path="/users/:userId/delete" component={DeleteProfile} />`
 
 ### Posts
 
@@ -22,6 +14,30 @@
 * `<Route exact path="/posts/:postId" component={Post} />`
 * `<Route exact path="/posts/:postId/edit" component={EditPost} />` - modal
 * `<Route exact path="/posts/:postId/delete" component={DeletePost} />`
+
+### Private Routes - can only be accessed if logged in
+
+* `<PrivateRoute path="/profile" component={Profile} />`
+* `<PrivateRoute path="/news_feed" component={NewsFeed} />`
+
+### Auth Routes - cannot access these routes if logged in
+
+* `<AuthRoute path="/login" component={LoginFormPage} />`
+* `<AuthRoute path="/" component={Splash} />`
+
+### 404
+
+* `<Route path="*"> <NotFound /> </Route>`
+
+-------------
+
+# Bonus
+
+### User
+
+* `<Route exact path="/users/:userId" component={ProfileComponent} />`
+* `<Route exact path="/users/:userId/edit" component={ProfileForm} />`
+* `<Route exact path="/users/:userId/delete" component={DeleteProfile} />`
 
 ### Groups
 
