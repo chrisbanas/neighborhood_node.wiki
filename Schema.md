@@ -74,21 +74,15 @@
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `user_id`         | bigint    | not null, indexed, foreign key |
-| `post_id`         | bigint    | not null, indexed, foreign key |
-| `neighborhood_id` | bigint    | not null, indexed, foreign key |
+| `liker_id`        | bigint    | not null, foreign key          |
+| `likeable_type`   | string    | not null, indexed,             |
+| `likeable_id`     | bigint    | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `user_id` references `users`
-* `post_id` references `posts`
-* `neighborhood_id` references `neighborhood`
-* index on `[:post_id, :user_id, :neighborhood_id]`
-* `has_many :likes`
-* `has_one :post`
-* `belongs_to user`
-* `belongs_to post`
-* `belongs_to :neighborhood`
+* `validates :liker_id, uniqueness: { scope: %i[likeable_id likeable_type] }`
+* `belongs_to :liker`
+* `belongs_to :likeable`
 
 --------------
 
