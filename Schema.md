@@ -60,17 +60,16 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `author_id` references `users`
-* `neighborhood_id` references `neighborhood`
-* index on `[:author_id, :neighborhood_id]`
-* `has_many :comments`
-* `has_many :likes`
+* `validates :body, presence: true`
 * `belongs_to author`
 * `belongs_to :neighborhood`
+* `has_many :comments`
+* `has_many :likes` - Polymorphic
+* `has_many_attached :photos`
 
 --------------
 
-## `likes` Will be polymorphic for nested likes in comments of comments
+## `likes` Polymorphic table for posts and comment likes
 
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
