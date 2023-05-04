@@ -15,3 +15,9 @@ Please feel free to explore the different sections of the wiki, ask questions, a
 - [Sample State](https://github.com/chrisbanas/neighborhood_node/wiki/Sample-State)
 - [Frontend Routes & Components](https://github.com/chrisbanas/neighborhood_node/wiki/Frontend-Routes-&-Components)
 - [Backend Routes](https://github.com/chrisbanas/neighborhood_node/wiki/Backend-Routes)
+
+## References
+
+The Neighborhood Node platform is a clone of the Nextdoor platform, which is a social networking service for neighborhoods. Nextdoor allows users to connect with their neighbors, exchange local information and recommendations, and participate in community events (Nextdoor, n.d.). The Neighborhood Node project aims to build a similar platform that promotes community engagement and fosters a sense of belonging among neighbors.
+
+Reference: Nextdoor. (n.d.). About Nextdoor. Retrieved May 4, 2023, from https://nextdoor.com/about_us/
