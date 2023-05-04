@@ -11,25 +11,31 @@
 
 ### `session`
 
-* Index: `GET /api/session` - restore session
-* Create: `POST /api/session` - log in
-* Delete: `DELETE /api/session` - log out
+* Show: `GET /api/session` - restore session
+* Create: `POST /api/session` - login
+* Delete: `DELETE /api/session` - logout
 
-### `posts` - will get likes and comments at the same time
-* Index: `GET /api/:neighborhood_id/posts` - returns relevant posts (filtered by `data/params`)
+### `posts` - since likes are polymorphic there are no routes or controllers and it is handled in posts
+* Index: `GET /api/posts` - returns relevant posts (filtered by `data/params`)
 * Show: `GET /api/posts/:id` - returns post
-* Create: `POST /api/posts` - creates a post
+* Create: `POST /api/posts` - create a post
 * Update: `PATCH /api/posts/:id` - edit a post
 * Delete: `DELETE /api/posts/:id` - remove a post
+* Like: `POST /api/posts/:id/like` - like a post
+* Unlike: `DELETE /api/posts/:id/unlike` - unlike a post
 
-### `likes`
-* Create: `POST /api/likes` - like a post
-* Delete: `DELETE /api/likes/:id` - unlike a post
+### `comments` - since likes are polymorphic there are no routes or controllers and it is handled in comments
+* Index: `GET /api/comments` - returns relevant comments (filtered by `data/params`)
+* Show: `GET /api/comments/:id` - returns comment
+* Create: `POST /api/comments` - create a comment
+* Update: `PATCH /api/comments/:id` - edit a comment
+* Delete: `DELETE /api/comments/:id` - remove a comment
+* Like: `POST /api/comments/:id/like` - like a comment
+* Unlike: `DELETE /api/comments/:id/unlike` - unlike a comment
 
-### `comments`
-* Create: `POST /api/comments` - Creates a comment for a post
-* Update: `PATCH/PUT /api/comments/:id` - Edits a comment for a post
-* Delete: `DELETE /api/comments/:id` - Removes a comment for a post
+-------------
+
+# Bonus
 
 ### `neighborhoods`
 * Index: `GET /api/neighborhoods` - Returns all neighborhoods
