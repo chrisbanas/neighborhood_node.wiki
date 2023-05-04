@@ -6,11 +6,10 @@
 | `name`       | text      | not null, unique      |
 | `created_at` | datetime  | not null              |
 
+* `validates :name, presence: true`
+
 * `has_many :users`
 * `has_many :posts`
-* `has_many :groups`
-* `has_many :events`
-* `has_many :classifieds`
 
 --------------
 
@@ -30,18 +29,23 @@
 | `updated_at`      | datetime  | not null                       |
 | `last_login`      | datetime  |                                |
 
-* index on `username, unique: true`
-* index on `email, unique: true`
-* index on `session_token, unique: true`
+* `validates :session_token, presence: true, uniqueness: true`
+* `validates :password, length: { in: 6..255 }, allow_nil: true`
+* `validates :first_name, presence: true`
+* `validates :last_name, presence: true`
+* `validates :email,
+        presence: true,
+        uniqueness: true,
+        length: { in: 3..255 },
+        format: { with: URI::MailTo::EMAIL_REGEXP, message:  "can't be an email" }`
+
 * `belongs_to :neighborhood`
 * `has_many :posts`
 * `has_many :comments`
 * `has_many :likes`
-* `has_many :groups`
-* `has_many :events`
-* `has_many :classifieds`
-* `has_many :private_chats`
-* `has_many :polls`
+* `has_many :liked_posts` - Polymorphic
+* `has_many :liked_comments`
+* `has_one_attached :photo`
 
 --------------
 
